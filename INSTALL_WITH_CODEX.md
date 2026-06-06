@@ -1,5 +1,12 @@
 Paste this into Codex or Claude Code to install the Outlook -> CRM connector starter.
 
+If the operator should not perform setup, have an admin or IT person use the admin setup note instead:
+- `../proposal-ops-send-to-admin.md`
+
+If you want the concepts first instead of jumping straight into setup:
+- How to Build Useful Closed-Loop AI Automations for an SMB — https://moran.bot/closed-loop-ai-automations-smb/
+- AI workflow building blocks by platform — https://moran.bot/ai-platform-translator/
+
 ```text
 Install this Outlook -> CRM connector starter for my machine.
 
